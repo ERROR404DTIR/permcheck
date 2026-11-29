@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 180" role="img" aria-labelledby="title desc">
+<title id="title">permcheck — Filesystem permission audit</title><desc id="desc">Animated read-only permission scan visualization for permcheck.</desc>
+<rect width="760" height="180" rx="18" fill="#111827"/>
+<text x="34" y="52" fill="#f8fafc" font-family="monospace" font-size="26" font-weight="700">permcheck</text>
+<text x="35" y="78" fill="#94a3b8" font-family="sans-serif" font-size="13">READ-ONLY PERMISSION SCAN</text>
+<path d="M40 126 H720" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<g fill="none" stroke="#f59e0b" stroke-width="3"><path d="M95 126 V102"/><path d="M250 126 V87"/><path d="M420 126 V102"/><path d="M610 126 V90"/></g>
+<g fill="#f59e0b"><circle cx="95" cy="126" r="7"/><circle cx="250" cy="126" r="7"/><circle cx="420" cy="126" r="7"/><circle cx="610" cy="126" r="7"/></g>
+<circle cx="250" cy="126" r="12" fill="none" stroke="#f59e0b"><animate attributeName="r" values="8;24;8" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="610" cy="126" r="12" fill="none" stroke="#f59e0b" opacity=".6"><animate attributeName="r" values="8;21;8" dur="3.6s" begin=".7s" repeatCount="indefinite"/></circle>
+<text x="40" y="158" fill="#64748b" font-family="monospace" font-size="10">INSPECT</text><text x="720" y="158" fill="#64748b" text-anchor="end" font-family="monospace" font-size="10">REPORT</text></svg>
